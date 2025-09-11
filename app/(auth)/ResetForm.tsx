@@ -28,7 +28,7 @@ const ResetForm = () => {
     if (!specialCharPattern.test(password)) return Alert.alert("Error", "Password must contain at least one special character");
     if (password !== confirmPassword) return Alert.alert("Error", "Passwords do not match");
 
-    router.push("/(auth)/SuccessScreen");
+    router.push("/(auth)/successScreen");
   };
 
   return (
@@ -48,7 +48,7 @@ const ResetForm = () => {
           <View className="items-center mb-7">
             <Text className="text-2xl font-bold mb-4">Reset Password</Text>
             <Text className="text-base text-gray-400">
-              Already have an account? <Text className="text-primary"><Link href={"/(auth)/(screen)/(signup)/Signup"}>Sign in</Link></Text> here
+              Already have an account? <Text className="text-primary"><Link href="/(auth)/signup">Sign in</Link></Text> here
             </Text>
           </View>
 
@@ -155,7 +155,7 @@ const ResetForm = () => {
           </TouchableOpacity>
 
           <View className="items-center">
-            <Text>Already have an account? <Link href={"/(auth)/(screen)/(signIn)/Signin"} className="text-primary">Sign In</Link></Text>
+            <Text>Already have an account? <Link href="/(auth)/signin" className="text-primary">Sign In</Link></Text>
           </View>
         </View>
       </ScrollView>

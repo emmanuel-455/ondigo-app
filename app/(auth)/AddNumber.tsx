@@ -23,7 +23,7 @@ const AddNumber = () => {
       return;
     }
 
-    router.push("/(auth)/(screen)/(ResetPassword)/ResetForm");
+    router.push("/(auth)/ResetForm");
     console.log("Phone Number:", `+${callingCode}${phoneNumber}`);
   };
 
@@ -33,7 +33,7 @@ const AddNumber = () => {
         <View className='items-center mb-10'>
           <Text className='text-2xl font-bold mb-4'>Reset Password</Text>
           <Text className='text-base text-gray-400'>
-            Already have an account? <Text className='text-primary underline'><Link href={"/(auth)/(screen)/(signIn)/Signin"}>Sign in</Link></Text> here
+            Already have an account? <Text className='text-primary underline'><Link href="/(auth)/signin">Sign in</Link></Text> here
           </Text>
         </View>
 
@@ -69,7 +69,7 @@ const AddNumber = () => {
         </TouchableOpacity>
 
         <View className='items-center'>
-          <Text><Link href={"/(auth)/(screen)/(signIn)/Signin"} className='text-primary'>Sign In</Link></Text>
+          <Text><Link href={"/(auth)/signin"} className='text-primary'>Sign In</Link></Text>
         </View>
       </View>
     </View>

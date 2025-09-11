@@ -15,7 +15,7 @@ import { Link, useRouter } from 'expo-router';
 import CountryPicker from 'react-native-country-picker-modal';
 import { Checkbox } from 'react-native-paper';
 
-const Signin = () => {
+const Signup = () => {
   const router = useRouter();
 
   const [countryCode, setCountryCode] = useState<any>('NG');
@@ -29,7 +29,7 @@ const Signin = () => {
   const [isChecked, setIsChecked] = useState<boolean>(false);
 
   const handleSubmit = () => {
-    router.push("/(auth)/(screen)/(signup)/OneTimePassword");
+    router.push("/(auth)/oneTimePassword");
   };
 
   return (
@@ -52,7 +52,7 @@ const Signin = () => {
             <View className='items-center'>
               <Text className='text-2xl font-bold mb-4'>Create Account</Text>
               <Text className='text-base text-gray-500'>
-                Already have an account? <Text className='text-primary'><Link href={"/(auth)/(screen)/(signIn)/Signin"}>Sign in</Link></Text> here
+                Already have an account? <Text className='text-primary'><Link href={"/(auth)/signin"}>Sign in</Link></Text> here
               </Text>
             </View>
 
@@ -165,7 +165,7 @@ const Signin = () => {
 
               {/* Footer Link */}
               <View className='items-center'>
-                <Text className='text-base'>Already registered? <Link href={"/(auth)/(screen)/(signIn)/Signin"} className='text-primary'>Sign In</Link></Text>
+                <Text className='text-base'>Already registered? <Link href={"/(auth)/signin"} className='text-primary'>Sign In</Link></Text>
               </View>
             </View>
           </View>
@@ -175,6 +175,6 @@ const Signin = () => {
   );
 };
 
-export default Signin;
+export default Signup;
 
 const styles = StyleSheet.create({});

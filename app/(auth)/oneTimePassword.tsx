@@ -57,7 +57,7 @@ export default function OneTimePassword() {
     const enteredOtp = otp.join("");
     if (enteredOtp.length === length) {
       console.log("Entered OTP:", enteredOtp);
-      router.push("/(auth)/SuccessScreen");
+      router.push("/(auth)/successScreen");
     } else {
       alert("Please enter complete OTP");
     }

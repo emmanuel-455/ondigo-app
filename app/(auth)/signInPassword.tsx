@@ -28,7 +28,7 @@ const SignInPassword = () => {
             Sign In
           </Text>
           <Text className="text-sm text-gray-400">
-            Don’t have an account? <Link href={"/(auth)/(screen)/(signup)/Signup"} className='text-primary'>Sign up</Link> here
+            Don’t have an account? <Link href={"/(auth)/signup"} className='text-primary'>Sign up</Link> here
           </Text>
         </View>
 
@@ -64,9 +64,9 @@ const SignInPassword = () => {
             <Text className="text-black font-medium text-[16px]">Login</Text>
           </TouchableOpacity>
 
-          <Text className="text-base text-primary text-center mt-4">
-            Forgot Password?
-          </Text>
+          <Link href={"/(auth)/signin_reset_password"} className="text-base text-primary text-center mt-4">
+                      Forgot Password?
+        </Link>
         </View>
       </View>
     </View>

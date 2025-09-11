@@ -2,7 +2,7 @@ import { StyleSheet, Text, TextInput, TouchableOpacity, View, Alert } from 'reac
 import React, { useState } from 'react';
 import { Link, useRouter } from 'expo-router';
 
-const Signin = () => {
+const SigninReset = () => {
   const router = useRouter();
   const [identifier, setIdentifier] = useState<string>(""); // email or phone
 
@@ -15,7 +15,7 @@ const Signin = () => {
 
     // Navigate to password screen with the identifier
     router.push({
-      pathname: "/(auth)/(screen)/(ResetPassword)/AddNumber",
+      pathname: "/(auth)/AddNumber",
       params: { identifier },
     });
   };
@@ -31,7 +31,7 @@ const Signin = () => {
           </Text>
           <Text className="text-base text-gray-400">
             Don’t have an account?{" "}
-            <Link href={"/(auth)/(screen)/(signup)/Signup"} className="text-primary">
+            <Link href={"/(auth)/signup"} className="text-primary">
               Sign up
             </Link> here
           </Text>
@@ -64,6 +64,6 @@ const Signin = () => {
   );
 };
 
-export default Signin;
+export default SigninReset;
 
 const styles = StyleSheet.create({});

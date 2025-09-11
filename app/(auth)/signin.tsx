@@ -15,7 +15,7 @@ const Signin = () => {
 
     // Navigate to password screen with the identifier
     router.push({
-      pathname: "/(auth)/(screen)/(signIn)/SignInPassword",
+      pathname: "/(auth)/SignInPassword",
       params: { identifier },
     });
   };
@@ -31,7 +31,7 @@ const Signin = () => {
           </Text>
           <Text className="text-base text-gray-400">
             Don’t have an account?{" "}
-            <Link href={"/(auth)/(screen)/(signup)/Signup"} className="text-primary">
+            <Link href={"/(auth)/signup"} className="text-primary">
               Sign up
             </Link> here
           </Text>
@@ -55,9 +55,9 @@ const Signin = () => {
           >
             <Text className="text-black font-medium text-[16px]">Continue</Text>
           </TouchableOpacity>
-          <Text className="text-base text-primary text-center mt-4">
+          <Link href={"/(auth)/signin_reset_password"} className="text-base text-primary text-center mt-4">
             Forgot Password?
-          </Text>
+          </Link>
         </View>
       </View>
     </View>

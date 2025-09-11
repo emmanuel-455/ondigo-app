@@ -3,27 +3,22 @@ import React from 'react';
 import { Tabs } from 'expo-router';
 
 const TabIcon = ({ focused, icon, title }: { focused: boolean; icon: any; title: string }) => {
-  const iconColor = focused ? '#FDB523' : '#484848'; // Focused: yellow, Unfocused: gray
-
+  const iconColor = focused ? '#FDB523' : '#484848';
   return (
-    <View style={styles.tabItem} className='flex- flex-col gap-2'>
+    <View style={styles.tabItem}>
       <Image source={icon} style={[styles.icon, { tintColor: iconColor }]} />
-      <Text style={[styles.title, { color: iconColor }]} className='text-sm'>{title}</Text>
+      <Text style={[styles.title, { color: iconColor }]}>{title}</Text>
     </View>
   );
 };
 
 const Layout = () => {
+  
+
   return (
     <Tabs
       screenOptions={{
         tabBarShowLabel: false,
-        tabBarItemStyle: {
-          width: '100%',
-          height: '100%',
-          justifyContent: 'center',
-          alignItems: 'center',
-        },
         tabBarStyle: {
           backgroundColor: '#F5F5F5',
           height: 90,
@@ -42,13 +37,8 @@ const Layout = () => {
         name="index"
         options={{
           title: 'Home',
-          headerShown: false,
           tabBarIcon: ({ focused }) => (
-            <TabIcon
-              focused={focused}
-              icon={require('../../../assets/icons/home.png')}
-              title="HOME"
-            />
+            <TabIcon focused={focused} icon={require('../../assets/icons/home.png')} title="HOME" />
           ),
         }}
       />
@@ -56,13 +46,8 @@ const Layout = () => {
         name="transaction"
         options={{
           title: 'Transaction',
-          headerShown: false,
           tabBarIcon: ({ focused }) => (
-            <TabIcon
-              focused={focused}
-              icon={require('../../../assets/icons/receipt.png')}
-              title="TRANSACTION"
-            />
+            <TabIcon focused={focused} icon={require('../../assets/icons/receipt.png')} title="TRANSACTION" />
           ),
         }}
       />
@@ -70,13 +55,8 @@ const Layout = () => {
         name="wallet"
         options={{
           title: 'Wallet',
-          headerShown: false,
           tabBarIcon: ({ focused }) => (
-            <TabIcon
-              focused={focused}
-              icon={require('../../../assets/icons/wallet.png')}
-              title="WALLET"
-            />
+            <TabIcon focused={focused} icon={require('../../assets/icons/wallet.png')} title="WALLET" />
           ),
         }}
       />
@@ -84,13 +64,8 @@ const Layout = () => {
         name="profile"
         options={{
           title: 'Profile',
-          headerShown: false,
           tabBarIcon: ({ focused }) => (
-            <TabIcon
-              focused={focused}
-              icon={require('../../../assets/icons/profile.png')}
-              title="PROFILE"
-            />
+            <TabIcon focused={focused} icon={require('../../assets/icons/profile.png')} title="PROFILE" />
           ),
         }}
       />
@@ -105,8 +80,7 @@ const styles = StyleSheet.create({
     flexDirection: 'column',
     alignItems: 'center',
     justifyContent: 'center',
-    minWidth: 112,
-    gap: 1
+    minWidth: 70,
   },
   icon: {
     width: 26,
@@ -114,5 +88,7 @@ const styles = StyleSheet.create({
   },
   title: {
     fontWeight: '800',
+    fontSize: 12,
+    marginTop: 2,
   },
 });
